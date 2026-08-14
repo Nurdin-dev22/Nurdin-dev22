@@ -1,16 +1,77 @@
-## Hi there 👋
+# Hi, I'm Nurdin Yussuf 👋
 
-<!--
-**Nurdin-dev22/Nurdin-dev22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Software Developer | 🌐 Web & Mobile Developer
 
-Here are some ideas to get you started:
+I’m a passionate software developer focused on building **modern, practical, and user-friendly applications**. I enjoy turning ideas into real-world solutions using web and mobile technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+* 💻 Software Developer
+* 🌐 Web & Mobile Application Developer
+* 📱 Flutter Developer
+* ⚙️ Backend Developer with Laravel & PHP
+* 🗄️ Database Management with MySQL
+* 🚀 Passionate about building practical solutions
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Frontend**
+
+* HTML
+* CSS
+* JavaScript
+
+**Mobile Development**
+
+* Flutter
+* Dart
+
+**Backend**
+
+* Laravel
+* PHP
+
+**Database**
+
+* MySQL
+
+---
+
+## 🚀 Featured Projects
+
+### 🧹 Cleanliness Reporting System
+
+A mobile and web-based system designed to improve cleanliness reporting, task assignment, and municipal sanitation management.
+
+### 🌐 Portfolio Website
+
+A modern personal portfolio website showcasing my skills, projects, and experience.
+
+### 📱 Flutter Applications
+
+Mobile applications built with Flutter, focusing on clean UI, usability, and practical functionality.
+
+---
+
+## 📊 What I Do
+
+* 🌐 Web Application Development
+* 📱 Mobile Application Development
+* 🔧 Backend API Development
+* 🗄️ Database Design & Management
+* 🎨 Responsive UI Development
+* 🚀 Full-Stack Application Development
+
+---
+
+## 📫 Connect With Me
+
+* 🐙 GitHub: **Nurdin-dev22**
+
+---
+
+### 🚀 Always Learning. Always Building. Always Improving.
